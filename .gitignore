@@ -1,0 +1,108 @@
+# ==============================================================================
+# Clínica Sorriso Sergipe — .gitignore
+# Stack SofTeam: C# / .NET (ASP.NET Core + EF Core + PostgreSQL) + Evolution API
+# ==============================================================================
+
+# --- Build & Resultados .NET / C# ---
+bin/
+obj/
+out/
+publish/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.nupkg
+*.snupkg
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# --- Testes & Cobertura (.NET / Playwright) ---
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+playwright-report/
+test-results/
+
+# --- Front-end auxiliar (Tailwind CSS / Assets) ---
+node_modules/
+wwwroot/css/app.min.css
+
+# --- Variáveis de Ambiente, Secrets e Certificados (NUNCA versionar) ---
+.env
+.env.*
+!.env.example
+appsettings.Development.local.json
+appsettings.Production.local.json
+appsettings.Secrets.json
+secrets.json
+*.pfx
+*.pem
+*.key
+
+# --- Docker / Evolution API (dados locais e sessões) ---
+docker-data/
+evolution-instances/
+postgres-data/
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Python (scripts auxiliares de validação CI) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- IDEs & Editores (Visual Studio / Rider / VS Code) ---
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Arquivos Temporários de Documentos / Planilhas ---
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# --- Documentos de Apoio, Governança e Automação (somente local) ---
+.github/
+scripts/
+docs/backlog-planilha.csv
+docs/preparacao-planning-poker.md
+docs/matriz-rastreabilidade-preliminar.md
+docs/github-project-setup.md
+docs/revisao-g06-g08.md
